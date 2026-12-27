@@ -1,0 +1,17 @@
+schema=1
+device=SM-T720
+from=20261219.6-t720-r6
+version=20261219.6-t720-r7
+version_code=7
+zip_name=2_OneUI7_SM-T720_20261219.6_r7_t720_wifi.zip
+zip_size=2743165033
+zip_sha256=5c0d1ee4773b41e3fb7fcdad16fd623818b925e7f22fea7b0bbb65e0895e9e2d
+parts=2
+part1_url=https://github.com/Tetovsk1/t720-ota/releases/download/r7/2_OneUI7_SM-T720_20261219.6_r7_t720_wifi.zip.001
+part1_size=1500000000
+part1_sha256=4c9100d47cd987b781c4af666b16888e36ea68447dc087d1e396c6d576208742
+part2_url=https://github.com/Tetovsk1/t720-ota/releases/download/r7/2_OneUI7_SM-T720_20261219.6_r7_t720_wifi.zip.002
+part2_size=1243165033
+part2_sha256=700854ca8945abcbca575391ff47e34f8f0fae10b382cda92d804ed9dc63d78b
+min_battery=30
+notes=T720 r7: automatic signed OTA updater, battery 7040 mAh, Gaming Hub fix, GOS removed, Open Camera 1.57.
